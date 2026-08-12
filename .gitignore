@@ -1,0 +1,206 @@
+# ================================
+# VECTOR DATABASE & AI DATA
+# ================================
+# Never commit vector database files - they're large and environment-specific
+chroma-data/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# ================================
+# SENSITIVE CONFIG & API KEYS
+# ================================
+# Never commit API keys or sensitive configuration
+.env
+.env.local
+.env.production
+**/application-local.yml
+openai-key.txt
+api-keys.txt
+
+# ================================
+# SPRING BOOT / JAVA
+# ================================
+HELP.md
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# STS (Spring Tool Suite)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# ================================
+# ANGULAR / NODE.JS
+# ================================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Angular build outputs
+/frontend/dist/
+/frontend/tmp/
+/frontend/out-tsc/
+/frontend/.angular/cache/
+
+# Angular environment files (if they contain secrets)
+/frontend/src/environments/environment.prod.ts
+/frontend/src/environments/environment.local.ts
+
+# ================================
+# DATABASE FILES
+# ================================
+# Local database files
+*.h2.db
+*.mv.db
+*.trace.db
+
+# MongoDB dumps
+*.bson
+*.json.gz
+mongo-dump/
+
+# ================================
+# LOGS & TEMP FILES
+# ================================
+*.log
+*.tmp
+*.temp
+logs/
+log/
+
+# ================================
+# DOCKER & DEPLOYMENT
+# ================================
+# Don't commit docker volumes
+docker-volumes/
+storage/
+
+# Docker environment files
+.env.docker
+docker-compose.override.yml
+
+# ================================
+# OPERATING SYSTEM
+# ================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ================================
+# IDE & EDITOR
+# ================================
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ================================
+# BUILD ARTIFACTS
+# ================================
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle
+.gradle
+/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ================================
+# TESTING
+# ================================
+# Test reports
+/test-results/
+/coverage/
+*.lcov
+
+# ================================
+# BACKUP & TEMPORARY FILES
+# ================================
+*.backup
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# ================================
+# PROJECT SPECIFIC
+# ================================
+# Your specific files to ignore
+demo-data/
+test-uploads/
+sample-prescriptions/
+dev-notes.txt
+todo.md
